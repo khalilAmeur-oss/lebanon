@@ -1,0 +1,91 @@
+.meal-card {
+  background: var(--color-bg);
+  border: var(--border-light);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.meal-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+}
+
+.meal-image-container {
+  width: 100%;
+  padding-top: 75%; /* 4:3 Aspect Ratio */
+  position: relative;
+  overflow: hidden;
+}
+
+.meal-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-normal);
+}
+
+.meal-card:hover .meal-image {
+  transform: scale(1.05); /* Slight zoom effect on hover */
+}
+
+.meal-content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.meal-name {
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+  color: var(--color-text-main);
+  /* The Disho menu uses serif for titles */
+}
+
+.meal-desc {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 24px;
+  flex: 1; /* Pushes footer to the bottom */
+}
+
+.meal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  border-top: 1px dashed #eaeaea;
+  padding-top: 16px;
+}
+
+.meal-price {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--color-primary); /* Use Lebanese Red for price matching Disho's red/orange */
+}
+
+.add-to-cart-btn {
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  background-color: transparent;
+  color: var(--color-secondary);
+  border: 1px solid var(--color-secondary);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.add-to-cart-btn:hover {
+  background-color: var(--color-secondary);
+  color: white;
+}

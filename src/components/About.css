@@ -1,0 +1,159 @@
+.about-section {
+  background-color: var(--color-bg-alt); /* Light warm background */
+  overflow: hidden;
+}
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+@media (min-width: 900px) {
+  .about-content {
+    flex-direction: row;
+    align-items: center;
+    gap: 120px;
+  }
+}
+
+/* Image Grid Collage similar to Disho "Our Story" */
+.about-image-grid {
+  flex: 1;
+  position: relative;
+  height: 400px;
+  max-width: 500px; /* Limit width to avoid enormous imgs on desktop */
+  margin: 0 auto;
+  width: 100%;
+}
+
+@media (min-width: 900px) {
+  .about-image-grid {
+    height: 600px;
+    margin: 0;
+  }
+}
+
+.about-img {
+  position: absolute;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-md);
+  object-fit: cover;
+  border: 6px solid white;
+}
+
+.img-1 {
+  width: 60%;
+  height: 60%;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  transform: rotate(-4deg);
+}
+
+.img-2 {
+  width: 50%;
+  height: 50%;
+  bottom: 10%;
+  right: 0;
+  z-index: 1;
+  transform: rotate(6deg);
+}
+
+.img-3 {
+  width: 55%;
+  height: 55%;
+  bottom: 0;
+  left: 15%;
+  z-index: 3;
+  transform: rotate(-2deg);
+}
+
+.about-text {
+  flex: 1;
+  text-align: center;
+}
+
+@media (min-width: 900px) {
+  .about-text {
+    text-align: center; /* Disho story is center aligned */
+  }
+}
+
+.section-title {
+  font-size: 2.5rem;
+  color: var(--color-text-main);
+}
+
+@media (min-width: 768px) {
+  .section-title {
+    font-size: 3.5rem;
+  }
+}
+
+.stars {
+  color: var(--color-primary);
+  font-size: 1.2rem;
+  margin-bottom: 32px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.lead-text {
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+  font-style: italic;
+  font-family: var(--font-serif);
+  margin-bottom: 24px;
+  line-height: 1.8;
+}
+
+.about-text p {
+  color: var(--color-text-muted);
+  line-height: 1.8;
+}
+
+.about-features {
+  margin-top: 48px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.feature h3 {
+  font-family: var(--font-sans);
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-primary);
+  margin-bottom: 12px;
+}
+
+.feature p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.signature {
+  margin-top: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.founder-name {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  color: var(--color-secondary);
+  font-style: italic;
+  margin-bottom: 4px;
+}
+
+.founder-title {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-text-muted);
+}
