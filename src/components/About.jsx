@@ -60,6 +60,10 @@ function About() {
               <span className="founder-name">The Founder</span>
               <span className="founder-title">Étudiant, Ingénieur & Passionné</span>
             </div>
+            
+            <div className="about-bottom-image">
+              <img src={about3} alt="The Lebanese House Specialty" />
+            </div>
           </div>
         </div>
       </div>

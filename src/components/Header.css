@@ -171,3 +171,95 @@
   justify-content: center;
   padding: 0 5px;
 }
+
+/* Mobile Responsive Fixes for Header */
+@media (max-width: 600px) {
+  .header-content {
+    flex-wrap: wrap;
+    row-gap: 12px;
+    padding: 0 16px;
+  }
+  
+  .header-actions {
+    gap: 8px;
+    width: auto;
+  }
+  
+  .auth-btn {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+  
+  .logo-main {
+    font-size: 1.1rem;
+  }
+  
+  .hamburger {
+    width: 24px;
+  }
+}
+
+@media (max-width: 400px) {
+  .auth-btn {
+    padding: 5px 8px;
+    font-size: 0.7rem;
+  }
+  
+  .header-actions {
+    gap: 6px;
+  }
+  
+  .cart-btn {
+    padding: 4px;
+  }
+}
+
+/* Mobile Navigation Menu */
+.mobile-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  background-color: var(--color-bg);
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+}
+
+.mobile-nav.open {
+  padding: 24px 0;
+  max-height: 300px; /* Big enough for the 3 links */
+  border-bottom: var(--border-light);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.mobile-nav a {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--color-text-main);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Hamburger animations */
+.hamburger.open .bar:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.hamburger.open .bar:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.open .bar:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+@media (min-width: 900px) {
+  .mobile-nav {
+    display: none !important;
+  }
+}

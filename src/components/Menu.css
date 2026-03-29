@@ -37,13 +37,13 @@
 /* 4 columns on large screens to fit 22 items nicely (will have 5.5 rows) */
 .menu-grid {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 32px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
 }
 
 @media (min-width: 600px) {
   .menu-grid {
-    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
   }
 }
 

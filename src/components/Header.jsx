@@ -5,6 +5,7 @@ import './Header.css';
 
 function Header({ onOpenCart, cartCount }) {
   const [session, setSession] = useState(null);
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const navigate = useNavigate();
 
   useEffect(() => {
@@ -29,7 +30,8 @@ function Header({ onOpenCart, cartCount }) {
   return (
     <header className="header">
       <div className="container header-content">
-        <div className="hamburger">
+        <div className={`hamburger ${isMobileMenuOpen ? 'open' : ''}`} onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}>
+          <span className="bar"></span>
           <span className="bar"></span>
           <span className="bar"></span>
         </div>
@@ -77,6 +79,12 @@ function Header({ onOpenCart, cartCount }) {
             </button>
           )}
         </div>
+      </div>
+      
+      <div className={`mobile-nav ${isMobileMenuOpen ? 'open' : ''}`}>
+        <a href="/#hero" onClick={() => setIsMobileMenuOpen(false)}>Accueil</a>
+        <a href="/#about" onClick={() => setIsMobileMenuOpen(false)}>Notre Histoire</a>
+        <a href="/#menu" onClick={() => setIsMobileMenuOpen(false)}>Menu</a>
       </div>
     </header>
   );

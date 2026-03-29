@@ -17,7 +17,7 @@ function Footer() {
               <h4>Contact</h4>
               <p>
                 <a href="https://www.google.com/maps/place/36%C2%B050'41.3%22N+10%C2%B010'12.5%22E/@36.8448031,10.1675624,17z/data=!3m1!4b1!4m4!3m3!8m2!3d36.8448031!4d10.1701373!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDMyNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" className="footer-map-link">
-                  📍 Ariana, Tunisie
+                  📍 Menzah 5, Tunisie
                 </a>
               </p>
               <p>📞 +216 55 186 055</p>
@@ -26,7 +26,7 @@ function Footer() {
             <div className="footer-col">
               <h4>Horaires</h4>
               <p>Lun - Dim</p>
-              <p>11H00 - 23H00</p>
+              <p>11h à 02h du matin</p>
             </div>
 
             <div className="footer-col">

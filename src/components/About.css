@@ -157,3 +157,21 @@
   letter-spacing: 1px;
   color: var(--color-text-muted);
 }
+
+.about-bottom-image {
+  margin-top: 56px;
+  width: 100%;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.about-bottom-image img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-md);
+  display: block;
+  object-fit: cover;
+  object-position: top;
+  max-height: 500px;
+}
