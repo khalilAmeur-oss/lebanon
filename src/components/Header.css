@@ -42,7 +42,7 @@
 
 .logo-the {
   font-family: var(--font-serif);
-  font-size: 0.8rem;
+  font-size: 0.95rem;
   letter-spacing: 2px;
   text-transform: uppercase;
   color: var(--color-secondary);
@@ -52,7 +52,7 @@
 
 .logo-main {
   font-family: var(--font-serif);
-  font-size: 1.4rem;
+  font-size: 1.8rem;
   margin: 0;
   color: var(--color-primary);
   text-transform: uppercase;
@@ -61,7 +61,7 @@
 
 @media (min-width: 768px) {
   .logo-main {
-    font-size: 1.8rem;
+    font-size: 2.2rem;
   }
 }
 
@@ -191,7 +191,7 @@
   }
   
   .logo-main {
-    font-size: 1.1rem;
+    font-size: 1.4rem;
   }
   
   .hamburger {

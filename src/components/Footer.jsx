@@ -15,11 +15,19 @@ function Footer() {
           <div className="footer-links">
             <div className="footer-col">
               <h4>Contact</h4>
-              <p>
-                <a href="https://www.google.com/maps/place/36%C2%B050'41.3%22N+10%C2%B010'12.5%22E/@36.8448031,10.1675624,17z/data=!3m1!4b1!4m4!3m3!8m2!3d36.8448031!4d10.1701373!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDMyNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" className="footer-map-link">
-                  📍 Menzah 5, Tunisie
-                </a>
-              </p>
+              <div className="footer-map-container" style={{ marginBottom: '12px' }}>
+                <iframe
+                  title="Emplacement Lebanese House"
+                  src="https://maps.google.com/maps?q=36.8468017578125,10.273136138916016&z=17&output=embed"
+                  width="100%"
+                  height="120"
+                  style={{ border: 0, borderRadius: '8px', marginBottom: '8px' }}
+                  allowFullScreen=""
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                ></iframe>
+                <p>📍 Les Berges du Lac 2, Rue Des Emeraudes</p>
+              </div>
               <p>📞 +216 55 186 055</p>
             </div>
 
