@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { WHATSAPP_NUMBER } from '../config/contact';
 import './CartDrawer.css';
 
 function CartDrawer({ isOpen, onClose, cartItems, onUpdateQuantity, onRemoveItem }) {
@@ -12,7 +13,7 @@ function CartDrawer({ isOpen, onClose, cartItems, onUpdateQuantity, onRemoveItem
 
   const handleWhatsAppOrder = (e) => {
     e.preventDefault();
-    
+
     if (cartItems.length === 0) return;
     if (!customerName || !customerPhone) {
       alert("Veuillez remplir votre nom et votre numéro de téléphone.");
@@ -20,29 +21,27 @@ function CartDrawer({ isOpen, onClose, cartItems, onUpdateQuantity, onRemoveItem
     }
 
     const total = calculateTotal().toFixed(2);
-    
-    let message = `Bonjour, je souhaite passer une commande chez The Lebanese House.\n\n`;
+
+    let message = `Bonjour, je souhaite passer une commande chez Lebanese House.\n\n`;
     message += `Nom : ${customerName}\n`;
     message += `Téléphone : ${customerPhone}\n\n`;
     message += `Commande :\n`;
-    
+
     cartItems.forEach(item => {
       message += `- ${item.name} x${item.quantity} — ${(item.price * item.quantity).toFixed(2)} DT\n`;
     });
-    
+
     message += `\nTotal : ${total} DT\n`;
-    
+
     if (customerNote) {
       message += `\nNote : ${customerNote}\n`;
     }
-    
+
     message += `\nMerci.`;
 
-    const whatsappNumber = "21655186055"; 
-    
     const encodedMessage = encodeURIComponent(message);
-    const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
-    
+    const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodedMessage}`;
+
     window.open(whatsappUrl, '_blank');
   };
 
@@ -99,37 +98,37 @@ function CartDrawer({ isOpen, onClose, cartItems, onUpdateQuantity, onRemoveItem
                 <h3>Informations de commande</h3>
                 <div className="form-group">
                   <label htmlFor="name">Nom / Prénom *</label>
-                  <input 
-                    type="text" 
-                    id="name" 
-                    value={customerName} 
-                    onChange={(e) => setCustomerName(e.target.value)} 
-                    required 
+                  <input
+                    type="text"
+                    id="name"
+                    value={customerName}
+                    onChange={(e) => setCustomerName(e.target.value)}
+                    required
                     placeholder="Votre nom"
                   />
                 </div>
                 <div className="form-group">
                   <label htmlFor="phone">Téléphone *</label>
-                  <input 
-                    type="tel" 
-                    id="phone" 
-                    value={customerPhone} 
-                    onChange={(e) => setCustomerPhone(e.target.value)} 
-                    required 
+                  <input
+                    type="tel"
+                    id="phone"
+                    value={customerPhone}
+                    onChange={(e) => setCustomerPhone(e.target.value)}
+                    required
                     placeholder="Votre numéro de téléphone"
                   />
                 </div>
                 <div className="form-group">
                   <label htmlFor="note">Note (optionnel)</label>
-                  <textarea 
-                    id="note" 
-                    value={customerNote} 
-                    onChange={(e) => setCustomerNote(e.target.value)} 
+                  <textarea
+                    id="note"
+                    value={customerNote}
+                    onChange={(e) => setCustomerNote(e.target.value)}
                     placeholder="Instructions spéciales..."
                     rows="2"
                   ></textarea>
                 </div>
-                
+
                 <button type="submit" className="btn btn-primary btn-block whatsapp-btn">
                   <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
                   Confirmer sur WhatsApp

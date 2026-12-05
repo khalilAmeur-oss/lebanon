@@ -1,5 +1,6 @@
 import './Footer.css';
 import logo1 from '../assets/logo1.jpeg';
+import { CONTACT_PHONE_DISPLAY, CONTACT_PHONE_E164 } from '../config/contact';
 
 function Footer() {
   return (
@@ -28,7 +29,12 @@ function Footer() {
                 ></iframe>
                 <p>📍 Les Berges du Lac 2, Rue Des Emeraudes</p>
               </div>
-              <p>📞 +216 55 186 055</p>
+              <p>
+                📞{' '}
+                <a href={`tel:${CONTACT_PHONE_E164}`} className="footer-map-link">
+                  {CONTACT_PHONE_DISPLAY}
+                </a>
+              </p>
             </div>
 
             <div className="footer-col">
